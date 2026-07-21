@@ -1,0 +1,14 @@
+{
+  "title": "The Two-Level Lie: The Transmon Is Not a Qubit — And the Entire Field Knows It",
+  "creators": [{"name": "Rowan Brad Quni-Gudzinas", "affiliation": "QNFO Research Collective"}],
+  "description": "At EJ/EC = 325 (Wang 2024's highest), the transmon has d=12 resolvable levels and relative anharmonicity of only 1.9%. It is 98.1% harmonic oscillator — a bosonic mode with an infinite ladder — and 1.9% 'qubit.' The qubit is the correction term, not the identity. This paper — Phase V of The Qubit Delusion — documents the transmon's bosonic confession through first-principles derivations, published experimental measurements (Wang 2024, Chen 2015, Motzoi 2009), and an architectural analysis showing the two-level model is physically false for the dominant superconducting qubit architecture.",
+  "upload_type": "publication",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "version": "1.0",
+  "keywords": ["transmon", "qubit", "anharmonicity", "quantum computing", "qubit delusion", "bosonic mode", "DRAG pulse", "quantum advantage", "superconducting qubit"],
+  "related_identifiers": [
+    {"relation": "isPartOf", "identifier": "10.5281/zenodo.21452227"},
+    {"relation": "cites", "identifier": "10.5281/zenodo.21440671"}
+  ]
+}
