@@ -3,8 +3,8 @@
 **Project slug:** `the-two-level-lie`
 **Full title:** The Two-Level Lie: Transmon Anharmonicity as a Bosonic Confession
 **Series:** Phase V of The Qubit Delusion
-**Date:** 2026-07-21
-**Status:** Phase 0 — Initialization
+**Date:** 2026-07-21 (updated 2026-07-22)
+**Status:** v2.0 Published — DOI 10.5281/zenodo.21484345
 
 ---
 
@@ -242,13 +242,13 @@ v1.0 did NOT explain *why* the two-level approximation can never be made exact �
 
 | Task | Deliverable | Status |
 |:-----|:------------|:-------|
-| **DD** | KG + D1 + 5-source literature sweep: categorical functors, Trotter error bounds, geometric quantization, approximation theory | pending |
-| **Draft §9** | The Translation Gap: categorical incompatibility + algebraization impossibility | pending |
-| **Draft §10** | Approximation Entropy: formal definition, Rosetta's Constant derivation | pending |
-| **Draft §11** | The Trotter Wall: Trotter decomposition, effective gate count formula | pending |
-| **Draft §12** | Implications: Fractal Wall theorem, calorimetry experimental protocol | pending |
-| **Refs** | Update refs.bib with Part II citations | pending |
-| **Publish** | Rebuild paper.pdf, Zenodo v2.0, redeploy | pending |
+| **DD** | KG + D1 + 5-source literature sweep: categorical functors, Trotter error bounds, geometric quantization, approximation theory | completed |
+| **Draft §9** | The Translation Gap: categorical incompatibility + algebraization impossibility | completed |
+| **Draft §10** | Approximation Entropy: formal definition, Rosetta's Constant derivation | completed |
+| **Draft §11** | The Trotter Wall: Trotter decomposition, effective gate count formula | completed |
+| **Draft §12** | Implications: Fractal Wall theorem, calorimetry experimental protocol | completed |
+| **Refs** | Update refs.bib with Part II citations | completed (5 new: Gong 2023, Mehendale 2023, Yang 2025 + others) |
+| **Publish** | Rebuild paper.pdf, Zenodo v2.0, redeploy | completed — DOI 10.5281/zenodo.21484345, papers.qnfo.org HTTP 200, R2 synced |
 
 ## §8.5 Success Criteria (v2.0)
 
