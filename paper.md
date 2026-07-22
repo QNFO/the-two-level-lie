@@ -4,7 +4,7 @@ subtitle: "The Transmon Is Not a Qubit — And the Entire Field Knows It"
 author: "Rowan Brad Quni-Gudzinas"
 date: "2026-07-22"
 license: "QNFO Unified License Agreement (QNFO-ULA)"
-doi: "10.5281/zenodo.21481054"
+doi: "10.5281/zenodo.21484345"
 status: "published"
 series: "Phase V of The Qubit Delusion"
 ---

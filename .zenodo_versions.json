@@ -1,13 +1,18 @@
 {
   "concept_doi": "10.5281/zenodo.21481053",
-  "latest_deposit_id": "21481054",
+  "latest_deposit_id": "21484345",
   "versions": [
     {
       "doi": "10.5281/zenodo.21481054",
       "deposit_id": "21481054",
       "tag": "v1.0",
-      "published_at": "2026-07-22",
-      "title": "The Two-Level Lie: The Transmon Is Not a Qubit — And the Entire Field Knows It"
+      "published_at": "2026-07-22"
+    },
+    {
+      "doi": "10.5281/zenodo.21484345",
+      "deposit_id": "21484345",
+      "tag": "v2.0",
+      "published_at": "2026-07-22"
     }
   ]
 }
