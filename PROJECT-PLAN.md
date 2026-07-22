@@ -203,3 +203,57 @@ This paper fills that gap. It bridges the ontological critique with quantitative
 | Version | Date | Description |
 |:--------|:-----|:------------|
 | v0.1-phase0 | 2026-07-21 | Project initialization: repo, scaffold, charter, WBS, risk register, core claim lock |
+| v1.0 | 2026-07-22 | Phase 5 Publication — v1.0 published, DOI 10.5281/zenodo.21481054 |
+| v2.0 | TBD | Part II: "The Approximation Entropy" — meta-mathematical extension |
+
+---
+
+# §8 — V2.0 CHARTER: Part II — The Approximation Entropy
+
+## §8.1 Motivation
+
+v1.0 established that the transmon is a bosonic mode actively coerced into two-level behavior. It made the *physics case*: leakage, DRAG, the anharmonicity trade-off, and the Boson-Pauli Confusion.
+
+v1.0 did NOT explain *why* the two-level approximation can never be made exact — not just "the field hasn't achieved it yet", but "it is mathematically impossible at any finite resource cost." That is the gap Part II fills.
+
+## §8.2 Core Claim Lock (v2.0)
+
+**Primary Claim (v2.0):** The translation from continuous bosonic physics to discrete digital computation is a non-exact functor. The cost of this translation — the Approximation Entropy $S_A$ — is irreducible, scales as $\ln(1/\alpha_r)$, and constitutes a new fundamental bound on digital quantum computation with bosonic hardware.
+
+**Sub-Claims (v2.0):**
+
+1. **C5 — Categorical Non-Exactness:** The translation functor $F: \mathbf{P} \to \mathbf{C}$ mapping continuous physical dynamics to discrete computational logic is not exact for bosonic systems. The invariant preserved in $\mathbf{P}$ but destroyed in $\mathbf{C}$ is the symplectic structure of the continuous phase space.
+
+2. **C6 — Algebraization Impossibility:** The transmon's $\cos(\phi)$ potential is transcendentally non-algebraizable — any finite-order polynomial truncation introduces an irreducible error scaling as $e^{-\sqrt{8E_J/E_C}}$, the same exponential that suppresses charge noise. Nature enforces a strict trade-off: exponential noise protection OR exponential algebraic convergence, but not both.
+
+3. **C7 — Approximation Entropy (Rosetta's Constant):** The thermodynamic cost of translating a continuous bosonic state to a discrete digital register is $S_A = k_B T \ln(1/\alpha_r)$. For state-of-the-art transmons ($\alpha_r = 1.9\%$), this is $\approx 4$ bits of irreversible entropy per gate operation — a fundamental heat load from translation, independent of decoherence.
+
+4. **C8 — The Trotter Wall:** Every "logical gate" on a transmon requires $n \propto \omega_p/\alpha_r$ Trotter steps to keep the decomposition error below fault-tolerance thresholds. For $\omega_p/\alpha_r \approx 50$, the effective gate count of any transmon algorithm is $50\times$ the advertised count, pushing circuits beyond coherence limits.
+
+5. **C9 — The Fractal Wall:** The set of physical Hamiltonians is a fractal manifold in mathematical-structure space. The "digital" subset is measure-zero. Almost all physical systems cannot be efficiently translated to digital circuits — the transmon sits at the boundary where translation is possible but exponentially costly.
+
+## §8.3 Falsification Conditions (v2.0)
+
+- If a transmon architecture is demonstrated with $\alpha_r > 5\%$ at $E_J/E_C > 500$, simultaneously violating the $\alpha_r \propto 1/\sqrt{E_J/E_C}$ scaling and the algebraization impossibility bound, C5 and C6 are falsified.
+- If a calorimetry experiment (Part II §12.2) measures zero excess heat from DRAG-pulsed gate sequences vs. free evolution, C7 is falsified.
+- If a Trotterization scheme is discovered that achieves $n \leq 5$ Trotter steps per logical gate for transmons at $\alpha_r = 1.9\%$ with error $< 10^{-4}$, C8 is weakened.
+
+## §8.4 Part II WBS
+
+| Task | Deliverable | Status |
+|:-----|:------------|:-------|
+| **DD** | KG + D1 + 5-source literature sweep: categorical functors, Trotter error bounds, geometric quantization, approximation theory | pending |
+| **Draft §9** | The Translation Gap: categorical incompatibility + algebraization impossibility | pending |
+| **Draft §10** | Approximation Entropy: formal definition, Rosetta's Constant derivation | pending |
+| **Draft §11** | The Trotter Wall: Trotter decomposition, effective gate count formula | pending |
+| **Draft §12** | Implications: Fractal Wall theorem, calorimetry experimental protocol | pending |
+| **Refs** | Update refs.bib with Part II citations | pending |
+| **Publish** | Rebuild paper.pdf, Zenodo v2.0, redeploy | pending |
+
+## §8.5 Success Criteria (v2.0)
+
+1. Part II adds ≥4 new sections to paper.md (target: 8K–12K new chars, total paper 23K–27K)
+2. ≥5 new external citations specific to Part II claims
+3. C5–C9 each have explicit falsification conditions
+4. Rosetta's Constant $S_A$ derived with explicit formula and computed value for $\alpha_r = 1.9\%$
+5. Zenodo v2.0 published under same concept DOI as v1.0
